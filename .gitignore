@@ -1,0 +1,8 @@
+nodejs-api/.env
+laravel-api/.env
+nodejs-api/node_modules
+laravel-api/vendor
+.DS_Store
+laravel-api/node_modules
+config.bat
+node_modules
